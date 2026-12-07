@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toko Haber Ku – Promosi Instagram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#F8B4C8;--pink-d:#E8799C;--pink-l:#FCE4EC;--bg:#fff;--tx:#222;--mu:#666;--card:#fff;--bd:#f3d3de;--sh:0 8px 24px rgba(232,121,156,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff;--tx:#222}}
+:root[data-theme="dark"]{--bg:#fff;--tx:#222}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+.nb{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:18px;display:flex;gap:8px;align-items:center}
+.logo i{width:30px;height:30px;border-radius:10px;background:var(--pink);display:grid;place-items:center;font-style:normal;font-size:16px}
+.links{display:flex;gap:24px;font-size:14px;font-weight:500}
+.links a:hover{color:var(--pink-d)}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 14px Poppins,sans-serif;padding:12px 22px;border-radius:999px;background:var(--pink-d);color:#fff;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn.o{background:#fff;color:var(--pink-d);border:2px solid var(--pink)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink-d);outline-offset:2px}
+.hero{background:linear-gradient(160deg,var(--pink-l),#fff 70%);padding:56px 0}
+.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.15;font-weight:800;margin:0 0 16px}
+.hero p{color:var(--mu);max-width:480px}
+.bt{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.ph{background:#fff;border-radius:28px;box-shadow:var(--sh);padding:18px;max-width:300px;margin:auto;transform:rotate(3deg)}
+.ph .top{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--pink-d))}
+.ph .img{height:150px;border-radius:16px;background:linear-gradient(135deg,var(--pink-l),var(--pink))}
+.ph .st{display:flex;gap:14px;margin-top:12px;font-size:20px;color:var(--pink-d);font-weight:600}
+.ph small{display:block;color:var(--mu);font-size:12px}
+section{padding:56px 0}
+h2{font-size:28px;margin:0 0 6px;font-weight:700}
+.sub{color:var(--mu);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;box-shadow:var(--sh);transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.card .n{font-weight:700;font-size:15px}
+.card .q{font-size:30px;font-weight:800;margin:4px 0}
+.card .p{color:var(--pink-d);font-weight:700;font-size:20px;margin-bottom:16px}
+.card .btn{width:100%;text-align:center}
+.alt{background:var(--pink-l)}
+.note{background:#fff;border:1px dashed var(--pink-d);border-radius:16px;padding:16px 20px;font-size:14px;margin-top:24px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{text-align:center;padding:22px;background:#fff;border-radius:20px;box-shadow:var(--sh)}
+.step b{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:var(--pink);font-size:22px}
+.step h3{margin:0 0 4px;font-size:16px}.step p{margin:0;font-size:13px;color:var(--mu)}
+.feat{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.feat div{background:var(--pink-l);border-radius:16px;padding:18px 14px;text-align:center;font-size:14px;font-weight:500}
+details{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mu);font-size:14px}
+footer{background:#2a2a2a;color:#ddd;padding:40px 0 20px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;margin:0 0 10px}footer a{display:block;margin-bottom:6px}footer a:hover{color:var(--pink)}
+.cp{border-top:1px solid #444;margin-top:24px;padding-top:16px;text-align:center;font-size:13px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:.2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.md{background:#fff;border-radius:22px;max-width:480px;width:100%;max-height:92vh;overflow:auto;padding:24px;animation:pop .2s}
+@keyframes pop{from{transform:scale(.95);opacity:0}}
+.md h3{margin:0 0 12px}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input,textarea{width:100%;padding:10px 12px;border:1.5px solid var(--bd);border-radius:12px;font:14px Poppins,sans-serif;color:var(--tx);background:#fff}
+input[readonly]{background:var(--pink-l)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:#c0392b;font-size:12px;min-height:16px;margin-top:6px}
+.md .small{font-size:12px;color:var(--mu);margin-top:10px}
+.row{display:flex;gap:10px;margin-top:14px}.row .btn{flex:1}
+@media (max-width:860px){.hg{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr}
+.burger{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--bd)}.links.on{display:flex}.links a{padding:14px 20px;border-top:1px solid var(--pink-l)}}
+@media (max-width:480px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w nb">
+<a class="logo" href="#beranda"><i>♥</i>TOKO HABER KU</a>
+<button class="burger" id="bg" aria-label="Buka menu" aria-expanded="false">☰</button>
+<div class="links" id="lk">
+<a href="#beranda">Beranda</a><a href="#followers">Followers</a><a href="#likes">Likes</a><a href="#cara">Cara Pembelian</a><a href="#faq">FAQ</a><a href="#kontak">Hubungi Kami</a>
+</div></div></nav>
+
+<header class="hero" id="beranda"><div class="w hg">
+<div>
+<h1>TINGKATKAN JANGKAUAN INSTAGRAM KAMU BERSAMA TOKO HABER KU!</h1>
+<p>Temukan layanan promosi Instagram dengan pilihan paket yang mudah, harga transparan, dan pemesanan praktis melalui WhatsApp.</p>
+<div class="bt"><a class="btn" href="#followers">Lihat Paket Followers</a><a class="btn o" href="#likes">Lihat Paket Likes</a></div>
+</div>
+<div class="ph" aria-hidden="true"><div class="top"><div class="av"></div><div><b>akunkamu</b><small>Instagram</small></div></div><div class="img"></div><div class="st"><span>♥</span><span>💬</span><span>➤</span></div><small>Disukai oleh banyak orang</small></div>
+</div></header>
+
+<section id="followers"><div class="w"><h2>Paket Followers Instagram</h2><p class="sub">Pilih jumlah followers sesuai kebutuhan akunmu.</p><div class="grid" id="gf"></div></div></section>
+<section id="likes" class="alt"><div class="w"><h2>Paket Likes Instagram</h2><p class="sub">Pilih jumlah likes untuk postinganmu.</p><div class="grid" id="gl"></div>
+<div class="note">Pembayaran dilakukan setelah konfirmasi admin melalui WhatsApp. Pastikan detail pesanan dan ketersediaan layanan sudah sesuai sebelum melakukan pembayaran.</div></div></section>
+
+<section id="cara"><div class="w"><h2>Cara Pembelian</h2><p class="sub">Empat langkah mudah untuk memesan.</p><div class="steps">
+<div class="step"><b>🛍️</b><h3>1. Pilih Produk</h3><p>Pilih paket followers atau likes sesuai kebutuhan.</p></div>
+<div class="step"><b>📝</b><h3>2. Isi Data Pemesanan</h3><p>Masukkan username dan link Instagram.</p></div>
+<div class="step"><b>💬</b><h3>3. Konfirmasi WhatsApp</h3><p>Kirim pesanan kepada admin melalui WhatsApp.</p></div>
+<div class="step"><b>✅</b><h3>4. Pembayaran dan Proses</h3><p>Lakukan pembayaran setelah mendapatkan konfirmasi admin.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="w"><h2>Keunggulan Toko Haber Ku</h2><p class="sub">Belanja yang jelas dan sederhana.</p><div class="feat">
+<div>Pemesanan praktis melalui WhatsApp</div><div>Harga paket transparan</div><div>Pilihan paket beragam</div><div>Konfirmasi pesanan oleh admin</div><div>Layanan pelanggan melalui WhatsApp</div>
+</div></div></section>
+
+<section id="faq"><div class="w" style="max-width:760px"><h2>FAQ</h2><p class="sub">Pertanyaan yang sering ditanyakan.</p>
+<details><summary>Bagaimana cara memesan?</summary><p>Pilih paket, isi data pemesanan, kemudian kirim pesanan melalui WhatsApp.</p></details>
+<details><summary>Apakah pembayaran dilakukan langsung di website?</summary><p>Tidak. Pembayaran dilakukan setelah admin mengonfirmasi pesanan melalui WhatsApp.</p></details>
+<details><summary>Apakah harus memberikan password Instagram?</summary><p>Tidak. Jangan pernah memberikan password Instagram kepada pihak lain.</p></details>
+<details><summary>Berapa lama proses pemesanan?</summary><p>Waktu pengerjaan akan diinformasikan oleh admin setelah konfirmasi.</p></details>
+<details><summary>Apakah semua pesanan langsung diproses?</summary><p>Pesanan diproses setelah ketersediaan layanan dan pembayaran dikonfirmasi.</p></details>
+</div></section>
+
+<footer id="kontak"><div class="w"><div class="fg">
+<div><div class="logo" style="color:#fff"><i>♥</i>TOKO HABER KU</div><p>Toko jasa promosi Instagram dengan paket jelas dan pemesanan praktis melalui WhatsApp.</p></div>
+<div><h4>Navigasi</h4><a href="#beranda">Beranda</a><a href="#followers">Followers</a><a href="#likes">Likes</a><a href="#cara">Cara Pembelian</a><a href="#faq">FAQ</a></div>
+<div><h4>Kontak</h4><a href="https://wa.me/6281218497386" target="_blank" rel="noopener">WhatsApp: 0812-1849-7386</a><p>Jam operasional: akan diinformasikan segera.</p></div>
+</div><div class="cp">Copyright © 2026 Toko Haber Ku.</div></div></footer>
+
+<a class="wa" href="https://wa.me/6281218497386" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.9L.5 23.5l5.8-1.5A11.8 11.8 0 0 0 20.5 3.5zM12 21.5a9.6 9.6 0 0 1-4.9-1.3l-.4-.2-3.4.9.9-3.3-.2-.4A9.6 9.6 0 1 1 12 21.5zm5.3-7.2c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a7.8 7.8 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.5a.6.6 0 0 0 0-.5c-.1-.1-.7-1.6-.9-2.2s-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="md">
+<h3 id="mt">Form Pemesanan</h3>
+<div id="fm">
+<label for="f1">Nama pelanggan</label><input id="f1" autocomplete="name">
+<label for="f2">Username Instagram</label><input id="f2" placeholder="@username" autocapitalize="none">
+<label for="f3">Link profil atau postingan Instagram</label><input id="f3" placeholder="https://instagram.com/...">
+<label for="f4">Produk yang dipilih</label><input id="f4" readonly>
+<div class="two"><div><label for="f5">Jumlah paket</label><input id="f5" readonly></div><div><label for="f6">Harga paket</label><input id="f6" readonly></div></div>
+<label for="f7">Catatan tambahan (opsional)</label><textarea id="f7" rows="2"></textarea>
+<div class="err" id="er" role="alert"></div>
+<p class="small">Jangan pernah mengirim password Instagram. Pembayaran dilakukan setelah konfirmasi admin melalui WhatsApp.</p>
+<div class="row"><button class="btn o" id="cx" type="button">Batal</button><button class="btn" id="go" type="button">Lanjutkan ke WhatsApp</button></div>
+</div></div></div>
+
+<script>
+var NO="6281218497386";
+var DATA={Followers:[[100,10000],[500,30000],[1000,45000],[2000,85000],[5000,175000],[10000,330000]],Likes:[[100,5000],[500,8000],[1000,12000],[2000,22000],[5000,45000],[10000,85000]]};
+function rp(n){return "Rp"+n.toLocaleString("id-ID")}
+function num(n){return n.toLocaleString("id-ID")}
+function render(type,el){
+  var h="";
+  DATA[type].forEach(function(p,i){
+    h+='<div class="card"><div class="n">Paket '+type+' '+(i+1)+'</div><div class="q">'+num(p[0])+' '+type+'</div><div class="p">'+rp(p[1])+'</div><button class="btn" data-t="'+type+'" data-i="'+i+'">Pesan Sekarang</button></div>';
+  });
+  document.getElementById(el).innerHTML=h;
+}
+render("Followers","gf");render("Likes","gl");
+var cur=null,ov=document.getElementById("ov"),last=null;
+function $(i){return document.getElementById(i)}
+function open_(t,i){
+  var p=DATA[t][i];cur={t:t,q:p[0],p:p[1]};last=document.activeElement;
+  $("f4").value=t;$("f5").value=num(p[0])+" "+t;$("f6").value=rp(p[1]);$("er").textContent="";
+  ov.classList.add("on");$("f1").focus();
+}
+function close_(){ov.classList.remove("on");if(last)last.focus()}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button[data-t]");
+  if(b)open_(b.dataset.t,+b.dataset.i);
+  if(e.target===ov)close_();
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&ov.classList.contains("on"))close_()});
+$("cx").onclick=close_;
+$("go").onclick=function(){
+  var n=$("f1").value.trim(),u=$("f2").value.trim(),l=$("f3").value.trim(),c=$("f7").value.trim();
+  if(!n||!u||!l){$("er").textContent="Nama, username, dan link Instagram wajib diisi.";return}
+  if(!/^https?:\/\/\S+\.\S+/i.test(l)){$("er").textContent="Link harus diawali https:// dan berupa alamat yang valid.";return}
+  var m="Halo Admin Toko Haber Ku!\n\nSaya ingin melakukan pemesanan.\n\nNama: "+n+"\nProduk: "+cur.t+"\nPaket: "+num(cur.q)+" "+cur.t+"\nHarga: "+rp(cur.p)+"\nUsername Instagram: "+u+"\nLink Instagram: "+l+(c?"\nCatatan: "+c:"")+"\n\nMohon konfirmasi ketersediaan layanan dan total pembayaran.\n\nTerima kasih.";
+  window.open("https://wa.me/"+NO+"?text="+encodeURIComponent(m),"_blank","noopener");
+  close_();
+};
+var bg=$("bg"),lk=$("lk");
+bg.onclick=function(){var o=lk.classList.toggle("on");bg.setAttribute("aria-expanded",o)};
+lk.addEventListener("click",function(e){if(e.target.tagName==="A"){lk.classList.remove("on");bg.setAttribute("aria-expanded","false")}});
+</script>
+</body>
+</html>
